@@ -1,0 +1,1 @@
+The FTC documentation is stored in the FTC repo.  You can use the link here to get there:  https://github.com/FTC-Team-519/documentation

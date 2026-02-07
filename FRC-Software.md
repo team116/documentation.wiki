@@ -13,7 +13,20 @@ MAKE SURE YOU HAVE SMART APP CONTROL OFF
     * Finish
   * `WPILib VS Code` on the desktop will be your IDE for FRC
 * Set up `WPILib VS Code`
-  * TODO
+  * Create a folder on the desktop called `FRC_code`
+  * Head inside `FRC_code` and open the terminal in that location
+  * run `git clone https://github.com/team116/ED[year].git` (substitute year for the current year)
+  * Open `[this year] WPILib VS Code`
+  * Press Ctrl+K then Ctrl+O to Open a folder, then select the newly created folder `ED[year]`
+  * Head to the extensions side tab (press Ctrl+Shift+X)
+  * Search for `Git Graph` and install it
+  * After it finishes installing, on the bottom bar, there should be text labled `Git Graph`. Click on it
+    * Press the gear in the top right of the screen
+    * Edit the user details such that the name is `ftc519` and the email is `<>`, enable `Use Globally`
+    * click `Add Remote`
+      * set the name to `origin`
+      * set the fetch URL to `https://ftc:[token]@github.com/team116/ED[year].git` (token is the PAT token, there should instructions on how to get it in Laptop software)
+  * TODO: FINISH WRITING DOCUMENTION FOR REV VENDORDEPS THINGIE
 * [[Choreo|https://github.com/SleipnirGroup/Choreo/releases]]
   * Be on `FPCSonboarding` network
   * scroll down and press `Show all assets`

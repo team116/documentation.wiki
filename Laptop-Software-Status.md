@@ -1,5 +1,5 @@
 # FRC Software
-| Laptop     | WPILib install        | WPILib setup          | Path planner          | Choreo                | Github Token          | Notes |
+| Laptop     | WPILib install        | WPILib setup          | Path planner          | Choreo                | Github Key            | Notes |
 | ---------- | --------------------- | --------------------- | --------------------- | --------------------- | --------------------- | ----- |
 | Laptop 1A  | <ul><li>[x] </li><ul> | <ul><li>[ ] </li><ul> | <ul><li>[x] </li><ul> | <ul><li>[x] </li><ul> | <ul><li>[ ] </li><ul> |       |
 | Laptop 1B  | <ul><li>[x] </li><ul> | <ul><li>[ ] </li><ul> | <ul><li>[x] </li><ul> | <ul><li>[x] </li><ul> | <ul><li>[ ] </li><ul> |       |

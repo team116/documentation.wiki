@@ -27,6 +27,11 @@ MAKE SURE YOU HAVE SMART APP CONTROL OFF
       * set the fetch URL to `https://ftc:[token]@github.com/team116/ED[year].git` (token is the PAT token, there should instructions on how to get it in Laptop software)
       * leave the Push URL blank so that it copies the fetch URL
   * TODO: FINISH WRITING DOCUMENTION FOR REV VENDORDEPS THINGIE (they should all be installed so finishing this is not important)
+  * Checking that REVOfline VendorDeps is working for 2026
+    * git clone `https://github.com/team116/ED2025-2026SDK.git` into `FRC_code`
+    * open the cloned repository in WPILib
+    * press Ctrl+Shift+P(or press the WPI icon in the top right) and type `WPI: Build Code` to build the code
+    * if it builds successfully, then your vendordeps is correct and REVOffline is correctly installed. Otherwise, reinstall the REVOffline vendor deps
 * [[Choreo|https://github.com/SleipnirGroup/Choreo/releases]]
   * Be on `FPCSonboarding` network
   * scroll down and press `Show all assets`

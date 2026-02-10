@@ -23,10 +23,10 @@ MAKE SURE YOU HAVE SMART APP CONTROL OFF
   * After it finishes installing, on the bottom bar, there should be text labled `Git Graph`. Click on it
     * Press the gear in the top right of the screen
     * Edit the user details such that the name is `ftc519` and the email is `<>`, enable `Use Globally`
-    * click `Add Remote`
-      * set the name to `origin`
+    * click the edit button on remote (it is next to the text `push` and looks like a pencil)
       * set the fetch URL to `https://ftc:[token]@github.com/team116/ED[year].git` (token is the PAT token, there should instructions on how to get it in Laptop software)
-  * TODO: FINISH WRITING DOCUMENTION FOR REV VENDORDEPS THINGIE
+      * leave the Push URL blank so that it copies the fetch URL
+  * TODO: FINISH WRITING DOCUMENTION FOR REV VENDORDEPS THINGIE (they should all be installed so finishing this is not important)
 * [[Choreo|https://github.com/SleipnirGroup/Choreo/releases]]
   * Be on `FPCSonboarding` network
   * scroll down and press `Show all assets`

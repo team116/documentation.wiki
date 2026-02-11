@@ -20,6 +20,7 @@ MAKE SURE YOU HAVE SMART APP CONTROL OFF
   * Press Ctrl+K then Ctrl+O to Open a folder, then select the newly created folder `ED[year]`
   * Head to the extensions side tab (press Ctrl+Shift+X)
   * Search for `Git Graph` and install it
+    * trust installer
   * After it finishes installing, on the bottom bar, there should be text labled `Git Graph`. Click on it
     * Press the gear in the top right of the screen
     * Edit the user details such that the name is `ftc519` and the email is `<>`, enable `Use Globally`
